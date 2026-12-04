@@ -212,6 +212,8 @@
 
 
 (package-activate 'company)
+(unless (package-installed-p 'company)
+  (package-install 'company))
 (require 'company)
 (use-package company
   :config
@@ -227,6 +229,8 @@
   (define-key company-active-map (kbd "M-p") #'company-select-previous)
   (define-key company-active-map (kbd "M-RET") #'company-complete-common-or-show-delayed-tooltip)
   (global-set-key (kbd "M-RET") #'company-complete)
+
+  (global-company-mode 1)
   )
 
 
