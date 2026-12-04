@@ -208,5 +208,28 @@
   (setq lsp-keymap-prefix "M-SPC l"))
 
 
+;;;;; company
+
+
+(package-activate 'company)
+(require 'company)
+(use-package company
+  :config
+  (define-key company-active-map (kbd "<tab>") nil)
+  (define-key company-active-map (kbd "TAB") nil)
+  (define-key company-active-map (kbd "<backtab>") nil)
+  (define-key company-active-map (kbd "<return>") nil)
+  (define-key company-active-map (kbd "RET") nil)
+  (define-key company-active-map (kbd "C-p") nil)
+  (define-key company-active-map (kbd "C-n") nil)
+
+  (define-key company-active-map (kbd "M-n") #'company-select-next)
+  (define-key company-active-map (kbd "M-p") #'company-select-previous)
+  (define-key company-active-map (kbd "M-RET") #'company-complete-common-or-show-delayed-tooltip)
+  (global-set-key (kbd "M-RET") #'company-complete)
+  )
+
+
+
 ;;; init.el ends here
 
