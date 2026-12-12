@@ -244,5 +244,13 @@
 
 
 
+;;;; Configuration for optional packages
+
+;;;;; yeetube
+
+(with-eval-after-load 'yeetube
+  (setq yeetube-download-directory "~/YTDL"))
+
+
 ;;; init.el ends here
 
