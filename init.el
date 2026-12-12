@@ -234,6 +234,15 @@
   )
 
 
+;;;;; typst-ts-mode
+
+(package-activate 'typst-ts-mode)
+(use-package typst-ts-mode
+  :config
+  (define-key typst-ts-mode-map (kbd "M-<return>") nil)
+   )
+
+
 
 ;;; init.el ends here
 
